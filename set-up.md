@@ -73,7 +73,10 @@ pip install -r requirements.txt
 * Web → [http://localhost](http://localhost)
 * API(まだアクセスしても何もない) → [http://localhost:8000](http://localhost:8000)
 
-
+* もしURLを開いても何も表示されなかったら、以下のコマンドを実行して、サーバーが4つ起動しているか確認してください。もし起動していなかったら#質問チャンネルまで！
+```bash
+docker compose ps
+```
 ---
 
 ## 6. フォルダー構成と役割
