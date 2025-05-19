@@ -51,6 +51,7 @@ pip install -r requirements.txt
 ```
 
 > venv を抜けるときは `deactivate`。
+>**開発を行う時は必ず仮想環境に入ってから作業をしよう！**
 ---
 
 ## 4. サービスの起動（run.sh で一括）
