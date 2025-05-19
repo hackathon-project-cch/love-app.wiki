@@ -49,9 +49,8 @@ python -m venv .venv
 pip install --upgrade pip
 pip install -r requirements.txt
 ```
-
+**開発を行う時は必ず仮想環境に入ってから作業をしよう！**
 > venv を抜けるときは `deactivate`。
->**開発を行う時は必ず仮想環境に入ってから作業をしよう！**
 ---
 
 ## 4. サービスの起動（run.sh で一括）
