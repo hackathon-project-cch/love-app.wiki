@@ -58,14 +58,16 @@ pip install -r requirements.txt
 開発サーバー群（db / nginx / web / api）はすべて run.sh にまとめてあります。ホスト OS でも venv 有効化後でも、以下 1 行で OK です。
 
 ```bash
-# 起動（ビルド込み）
-./run.sh start
+# Docker Desktopを立ち上げる
+
+# 起動
+docker compose up -d --build
 
 # ログを見る
-./run.sh logs
+docker compose ps
 
 # 停止
-./run.sh stop
+docker compose down
 ```
 
 ブラウザ確認:
