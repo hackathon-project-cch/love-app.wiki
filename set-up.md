@@ -112,37 +112,25 @@ love-app/
 **なので自信ない人はブランチ作らないでください！**
 
 ```bash
-# 1) 最新 develop を取得
-git checkout develop && git pull
+ # ──【1. 作業ブランチを最新化して作業＋プッシュ】─────────────
+  git fetch origin
+  git checkout Dev-kota
+  git merge origin/develop           # develop の最新を取り込む
+  # …ここでコーディング作業
+  git add .                          # 変更をステージ
+  git commit -m "コメント"            # 作業内容をコミット
+  git push origin Dev-kota           # リモートにプッシュ
 
-# 2) 個人ブランチを切る
-git switch -c feature/<yourname>/<topic>
-
-# 3) コードを書いて動作確認（./run.sh start → ブラウザ確認）
-
-# 4) コミット & プッシュ
-git add .
-git commit -m "〇〇機能実装"
-git push -u origin feature/<yourname>/<topic>
-
-# 5) GitHub で PR を develop へ → レビュー → Squash Merge
-
-# 6) 最新 develop を pull
-git checkout develop && git pull
+  # ──【2. develop へ切り替え＆マージ】────────────────────────
+  git checkout develop
+  git pull origin develop            # develop を最新化
+  git merge --no-ff origin/Dev-kota  # 作業ブランチをマージ
+  git push origin develop            # マージ結果をプッシュ
 ```
 
-> **原則** : `main` へ直接 push しない。常に `feature → develop → main` の順で統合します。
+> **原則** : `main` へ直接 push しない。プッシュする時は必ずブランチを確認！！
 
 ---
 
-## 8. よくあるトラブルシューティング
-
-| 症状                            | 対処                                                                 |
-| ----------------------------- | ------------------------------------------------------------------ |
-| VScodeのターミナル で `.venv` が有効化できない | `Set-ExecutionPolicy Bypass -Scope Process` を実行                    |
-| Port 3306 が既に使われている           | `.env` の `DB_PORT` を 3307 など空きポートに変更し `docker compose up -d db`    |
-| 依存追加したのに反映されない                | `pip install -r requirements.txt` を再実行／`docker compose up -d` をし直す |
-
----
 
 これでローカル venv + Docker の開発環境を誰でも再現できます。困ったら #質問 まで！
