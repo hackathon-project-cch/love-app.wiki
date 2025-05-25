@@ -60,6 +60,9 @@ pip install -r requirements.txt
 ```bash
 # Docker Desktopを立ち上げる
 
+# 仮想環境に入る
+. .venv\Scripts\Activate.ps1
+
 # 起動
 docker compose up -d --build
 
