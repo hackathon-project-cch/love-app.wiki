@@ -57,19 +57,27 @@ pip install -r requirements.txt
 
 開発サーバー群（db / nginx / web / api）はすべて run.sh にまとめてあります。ホスト OS でも venv 有効化後でも、以下 1 行で OK です。
 
+
+### Docker Desktopを立ち上げる
+特にノリカス
+
+### 仮想環境に入る
 ```bash
-# Docker Desktopを立ち上げる
-
-# 仮想環境に入る
 . .venv\Scripts\Activate.ps1
+```
 
-# 起動
+### 起動
+```bash
 docker compose up -d --build
+```
 
-# ログを見る
+### ログを見る
+```bash
 docker compose ps
+```
 
-# 停止
+### 停止
+```bash
 docker compose down
 ```
 
