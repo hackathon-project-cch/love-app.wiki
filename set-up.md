@@ -129,6 +129,7 @@ love-app/
   git fetch origin
   git checkout Dev-kota
   git merge origin/develop           # develop の最新を取り込む
+　git push origin Dev-kota           # リモートにプッシュ
   # …ここでコーディング作業
   git add .                          # 変更をステージ
   git commit -m "コメント"            # 作業内容をコミット
