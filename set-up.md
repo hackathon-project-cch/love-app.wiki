@@ -135,11 +135,10 @@ love-app/
   git commit -m "コメント"            # 作業内容をコミット
   git push origin Dev-kota           # リモートにプッシュ
 
-  # ──【2. develop へ切り替え＆マージ】────────────────────────
-  git checkout develop
-  git pull origin develop            # develop を最新化
-  git merge --no-ff origin/Dev-kota  # 作業ブランチをマージ
-  git push origin develop            # マージ結果をプッシュ
+  # ──【2. develop へ切り替え＆プルリクエスト】────────────────────────
+  GitHub上からプルリクエストを作成(create pull request)
+  into Dev-kota → from Developで経路を指定
+  @reiyaに承認してもらってください
 ```
 
 > **原則** : `main` へ直接 push しない。プッシュする時は必ずブランチを確認！！
